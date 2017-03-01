@@ -1,3 +1,5 @@
+## nullinux
+
 ###Recently featured on [Toolswatch.org](http://www.toolswatch.org/2016/11/nullinux-v3-5-null-session-tool/)!
 
 **nullinux** - is an internal penetration testing tool for Linux that enumerates smb null sessions on a network. It is very similar to enum4linux in that it is dependent on the samba package being installed on the system. However, it provides further benefits such as:
@@ -19,3 +21,7 @@ _Brute force using [Metasploit](https://www.offensive-security.com/metasploit-un
 The command line argument “–enumshares” will attempt to enumerate all available shares on the host and automatically attempt to enumerate the directory of each share found. Simplifying what used to be a very manual process. Both “–enumshares” and “–enumusers” can be implemented using the “–all” command line argument.<br>
 nullinux: _./nullinux.py –enumshares 192.168.1.1_<br>
 nullinux: _./nullinux.py -v –all 192.168.1.1_
+<br><br>
+## Example Usage
+See the Github repository for [usage](https://github.com/m8r0wn/nullinux/blob/master/examples/usage.txt) and [example output](https://github.com/m8r0wn/nullinux/tree/master/examples).<br><br>
+[![nullinux](https://img.youtube.com/vi/5WAqgRpgpTk/0.jpg)](https://www.youtube.com/watch?v=5WAqgRpgpTk)<br><br>
