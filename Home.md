@@ -24,4 +24,5 @@ nullinux: _./nullinux.py -v –all 192.168.1.1_
 <br><br>
 ## Example Usage
 See the Github repository for [usage](https://github.com/m8r0wn/nullinux/blob/master/examples/usage.txt) and [example output](https://github.com/m8r0wn/nullinux/tree/master/examples).<br><br>
+OR [watch](https://www.youtube.com/watch?v=5WAqgRpgpTk) nullinux in action below:<br><br>
 [![nullinux](https://img.youtube.com/vi/5WAqgRpgpTk/0.jpg)](https://www.youtube.com/watch?v=5WAqgRpgpTk)<br><br>
