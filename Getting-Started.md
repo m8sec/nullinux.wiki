@@ -1,7 +1,7 @@
-##Compatibility
+## Compatibility
 nullinux has been developed and tested on the Kali Linux operating system. However, any Linux distribution with Python 2.7, Python's Scapy module, and the Samba package is capable of running nullinux.
 
-##Download
+## Download
 In the Linux terminal type:
 - git clone https://github.com/m8r0wn/nullinux<br>
 - chmod 755 nullinux/nullinux.py
@@ -9,7 +9,7 @@ In the Linux terminal type:
 
 OR get the zip file [HERE](https://github.com/m8r0wn/nullinux/archive/master.zip)
 
-##Enumerating OS Information
+## Enumerating OS Information
 
     ~/nullinux# ./nullinux.py -v 192.168.2.30-33
     
@@ -30,7 +30,7 @@ OR get the zip file [HERE](https://github.com/m8r0wn/nullinux/archive/master.zip
     [+] 192.168.2.33: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
 
 
-##Enumerating Directories from a server
+## Enumerating Directories from a server
     ~/nullinux# ./nullinux.py -U Admin -P Password123 --enumshares 192.168.1.9
     
     Starting nullinux v3.0 | 07-12-2016 08:01
@@ -76,7 +76,7 @@ OR get the zip file [HERE](https://github.com/m8r0wn/nullinux/archive/master.zip
             +   System Volume Information         DHS
 
 
-##Enumerating User Accounts
+## Enumerating User Accounts
     ~/nullinux# ./nullinux.py --enumusers 10.0.0.5
     
     Starting nullinux v3.0 | 07-12-2016 08:12
