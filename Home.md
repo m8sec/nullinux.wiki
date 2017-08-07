@@ -9,7 +9,7 @@ Before each host is enumerated it is checked for open SMB ports. These ports can
 
 2. **Enumerating multiple hosts at once**<br>
 Although a simple command line loop can be created, nullinux simplifies enumerating multiple hosts at once.<br>
-Bash: _until [ ” $x"  = “3” ]; do enum4linux 192.168.1.$x; ((x++)); done_<br>
+Bash: _x=0;until [ $x -eq “3” ]; do enum4linux 192.168.1.$x; ((x++)); done_<br>
 OR nullinux: _./nullinux.py 192.168.1.1-3_
 
 3. **Creates a user.txt file** <br>
