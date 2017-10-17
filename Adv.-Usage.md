@@ -1,6 +1,4 @@
-## All Command Line Options for nullinux
-    
-                     nullinux | v4.0
+                         nullinux | v4.0
              SMB Null Session Enumeration Tool
     
     Scanning:
@@ -28,7 +26,7 @@
     
     Example Usage:
         python nullinux.py -users -quick DC1.Domain.net
-        python nullinux.py --all 192.168.0.0-5
-        python nullinux.py -shares 10.0.0.1,10.0.0.5
+        python nullinux.py -all 192.168.0.0-5
+        python nullinux.py -shares -U 'Domain\User' -P 'Password1' 10.0.0.1,10.0.0.5
         python nullinux.py 10.0.0.0/24
 
