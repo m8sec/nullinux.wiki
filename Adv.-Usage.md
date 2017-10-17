@@ -16,12 +16,10 @@
     
     Host:
         -U                  Set username (optional)
-    
         -P                  Set password (optional)
     
     More Options:
         -v                  Verbose Output
-    
         -h                  Help menu
     
     Example Usage:
