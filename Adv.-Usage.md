@@ -1,34 +1,35 @@
 ##All Command Line Options for nullinux
 
-                     nullinux | v3.5
-           SMB Null Session Enumeration Tool
-    
-    HOST:
-      -U                  	Set username    (optional)
-      -P                  	Set Password    (optional)
-    
-    CONNECTION:
-      -sT                 	TCP Connection scan
-      -sS                 	Stealth Scan 	(Default)
-      -sN                 	Don't Check for open smb-related ports(Just connect)
-      -p	     		    Specify ports 	(Default: 139,445) 		      	
-    
-    SHARES:
-      --enumshares        	Enumerate possible shares
-      -S share1,share2..  	Specify share(s)
-      -A                  	Try shares [IPC$, ADMIN$, C$]
-    
-    USERS:
-      --enumusers         	Enumerate users
-      --range #-#         	Specify range for RID cycling (Default range: 0-35,500-535)
-    
-    MORE OPTIONS:
-      --all		      	    Invoke all options [enumshares, enumusers]
-      -v	       	      	verbose output
-      -h	       	      	help
-    
-    EXAMPLES:
-      ./nullinux.py -sT -v --enumusers 10.0.0.1-10
-      ./nullinux.py -sN -U Administrator -P password --all 10.0.0.10
-      ./nullinux.py 10.0.0.1-255
+                 nullinux | v4.0
+         SMB Null Session Enumeration Tool
+
+Scanning:
+    -shares             Dynamically Enumerate all possible
+                        shares. (formally: --enumshares)
+
+    -users              Enumerate users through a variety of
+                        techniques. (formally: --enumusers)
+
+    -quick              Quickly enumerate users, leaving out brute
+                        force options. (used with: -users, or -all)
+
+    -all                Enumerate both users and shares
+                        (formally: --all)
+
+Host:
+    -U                  Set username (optional)
+
+    -P                  Set password (optional)
+
+More Options:
+    -v                  Verbose Output
+
+    -h                  Help menu
+
+
+Example Usage:
+    python nullinux.py -users -quick DC1.Domain.net
+    python nullinux.py --all 192.168.0.0-5
+    python nullinux.py -shares 10.0.0.1,10.0.0.5
+    python nullinux.py 10.0.0.0/24
 
