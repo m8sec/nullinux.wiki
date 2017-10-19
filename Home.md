@@ -10,7 +10,8 @@ Bash: _x=0;until [ $x -eq “3” ]; do enum4linux 192.168.1.$x; ((x++)); done_<
 OR nullinux: _python nullinux.py 192.168.1.1-3_
 
 2. **Creates a user.txt file** <br>
-By evoking the command line argument “-users”, nullinux will attempt to enumerate users through all available options and display the results on screen.A user.txt file will also be created to help in further exploration of the network and brute forcing.<br>
+By evoking the command line argument “-users”, nullinux will attempt to enumerate users through all available options and display the results on screen. A user.txt file will be created to help in further exploration of the network and brute forcing.<br>
+You can simplify the process of enumerating users using "-quick". This will perform a quick enumeration of users leaving out brute force options such as known usernames, rid cycling, and enumerating the LSA. <br>
 nullinux: _python nullinux.py -v -users 192.168.1.1_<br>
 _Brute force using [Metasploit](https://www.offensive-security.com/metasploit-unleashed/scanner-smb-auxiliary-modules/): auxiliary/scanner/smb/smb_login_
 
