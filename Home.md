@@ -17,8 +17,8 @@ _Brute force using [Metasploit](https://www.offensive-security.com/metasploit-un
 
 3. **Dynamically enumerates shares**<br>
 The command line argument “-shares” will attempt to enumerate all available shares on the host and automatically attempt to enumerate the directory of each share found. Simplifying what used to be a very manual process. Both “-shares” and “-users” can be implemented using the “-all” command line argument.<br><br>
-nullinux: _python nullinux.py -users 192.168.1.1_<br>
-nullinux: _python nullinux.py -all 192.168.1.1_
+    nullinux: _python nullinux.py -users 192.168.1.1_
+    nullinux: _python nullinux.py -all 192.168.1.1_
 <br><br>
 ## Example Usage
 See the [Getting Started page](https://github.com/m8r0wn/nullinux/wiki/Getting-Started)<br><br>
