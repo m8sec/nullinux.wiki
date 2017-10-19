@@ -11,13 +11,18 @@ OR get the zip file [HERE](https://github.com/m8r0wn/nullinux/archive/master.zip
 
 ## Enumerating OS Information
 
-    ~/nullinux# python nullinux.py -v 192.168.2.30-33
-    
-    Starting nullinux v4.0 | 07-12-2017 07:45
+    ~/nullinux# python nullinux.py 192.168.2.30-33
+
+           Starting nullinux v4.0 | 10-19-2017 08:20
+
+    [*] Targets Acquired, Starting Enumeration...
+
     [+] 192.168.2.30: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
     [+] 192.168.2.31: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
     [+] 192.168.2.32: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
     [+] 192.168.2.33: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
+
+    [*] Scan Complete
 
 
 ## Enumerating Directories from a server
