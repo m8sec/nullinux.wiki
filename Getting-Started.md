@@ -4,26 +4,16 @@ nullinux has been developed and tested on the Kali Linux operating system. Howev
 ## Download
 In the Linux terminal type:
 - git clone https://github.com/m8r0wn/nullinux<br>
-- chmod 755 nullinux/nullinux.py
+- cd nullinux<br>
 - and begin scanning!
 
 OR get the zip file [HERE](https://github.com/m8r0wn/nullinux/archive/master.zip)
 
 ## Enumerating OS Information
 
-    ~/nullinux# ./nullinux.py -v 192.168.2.30-33
+    ~/nullinux# python nullinux.py -v 192.168.2.30-33
     
-    Starting nullinux v3.0 | 07-12-2016 07:45
-    [+] Port scanning targets
-        + 192.168.2.30 : 139 Open
-        + 192.168.2.30 : 445 Open
-        + 192.168.2.31 : 139 Open
-        + 192.168.2.31 : 445 Open
-        + 192.168.2.32 : 139 Open
-        + 192.168.2.32 : 445 Open
-        + 192.168.2.33 : 139 Open
-        + 192.168.2.33 : 445 Open
-
+    Starting nullinux v4.0 | 07-12-2017 07:45
     [+] 192.168.2.30: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
     [+] 192.168.2.31: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
     [+] 192.168.2.32: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
@@ -31,12 +21,10 @@ OR get the zip file [HERE](https://github.com/m8r0wn/nullinux/archive/master.zip
 
 
 ## Enumerating Directories from a server
-    ~/nullinux# ./nullinux.py -U Admin -P Password123 --enumshares 192.168.1.9
+    ~/nullinux# python nullinux.py -U Admin -P Password123 -shares 192.168.1.9
     
-    Starting nullinux v3.0 | 07-12-2016 08:01
-    [+] Port scanning targets
-    
-    
+    Starting nullinux v4.0 | 07-12-2017 08:01
+
     [+] 192.168.1.9: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
         [*] Enumerating shares for 192.168.1.9
               	Sharename       Type      Comment
@@ -77,10 +65,7 @@ OR get the zip file [HERE](https://github.com/m8r0wn/nullinux/archive/master.zip
 
 
 ## Enumerating User Accounts
-    ~/nullinux# ./nullinux.py --enumusers 10.0.0.5
-    
-    Starting nullinux v3.0 | 07-12-2016 08:12
-    [+] Port scanning targets
+    ~/nullinux# ./nullinux.py -users 10.0.0.5
     
     [*] Gathering Domain information
         +Domain Name: WORKGROUP
