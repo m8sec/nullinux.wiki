@@ -26,3 +26,7 @@ See the [Getting Started page](https://github.com/m8r0wn/nullinux/wiki/Getting-S
 OR [watch](https://www.youtube.com/watch?v=5WAqgRpgpTk) nullinux in action below:<br>
 <br>
 [![nullinux](https://img.youtube.com/vi/5WAqgRpgpTk/0.jpg)](https://www.youtube.com/watch?v=5WAqgRpgpTk)<br><br>
+
+## Contributions:
+Have improvements or new features for nullinux? Let me know:<br>
+m8r0wn23@gmail.com
