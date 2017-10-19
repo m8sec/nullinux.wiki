@@ -21,6 +21,7 @@ nullinux: _python nullinux.py -users 192.168.1.1_<br>
 nullinux: _python nullinux.py -all 192.168.1.1_
 <br><br>
 ## Example Usage
+_NOTE:_ This video utilizes the previously release nullinux 3.5 version.<br>
 See the [Getting Started page](https://github.com/m8r0wn/nullinux/wiki/Getting-Started)<br><br>
 OR [watch](https://www.youtube.com/watch?v=5WAqgRpgpTk) nullinux in action below:<br>
 <br>
