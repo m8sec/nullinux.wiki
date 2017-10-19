@@ -7,17 +7,17 @@
 1. **Enumerating multiple hosts at once**<br>
 Although a simple command line loop can be created, nullinux simplifies enumerating multiple hosts at once.<br>
 Bash: _x=0;until [ $x -eq “3” ]; do enum4linux 192.168.1.$x; ((x++)); done_<br>
-OR nullinux: _./nullinux.py 192.168.1.1-3_
+OR nullinux: _python nullinux.py 192.168.1.1-3_
 
 2. **Creates a user.txt file** <br>
-By evoking the command line argument “–enumusers”, nullinux will attempt to enumerate users through all available options and display the results on screen.A user.txt file will also be created to help in further exploration of the network and brute forcing.<br>
-nullinux: _./nullinux.py -v –enumusers 192.168.1.1_<br>
+By evoking the command line argument “-users”, nullinux will attempt to enumerate users through all available options and display the results on screen.A user.txt file will also be created to help in further exploration of the network and brute forcing.<br>
+nullinux: _python nullinux.py -v -users 192.168.1.1_<br>
 _Brute force using [Metasploit](https://www.offensive-security.com/metasploit-unleashed/scanner-smb-auxiliary-modules/): auxiliary/scanner/smb/smb_login_
 
 3. **Dynamically enumerates shares**<br>
-The command line argument “–enumshares” will attempt to enumerate all available shares on the host and automatically attempt to enumerate the directory of each share found. Simplifying what used to be a very manual process. Both “–enumshares” and “–enumusers” can be implemented using the “–all” command line argument.<br>
-nullinux: _./nullinux.py –enumshares 192.168.1.1_<br>
-nullinux: _./nullinux.py -v –all 192.168.1.1_
+The command line argument “-shares” will attempt to enumerate all available shares on the host and automatically attempt to enumerate the directory of each share found. Simplifying what used to be a very manual process. Both “-shares” and “-users” can be implemented using the “-all” command line argument.<br>
+nullinux: _python nullinux.py -users 192.168.1.1_<br>
+nullinux: _python nullinux.py -all 192.168.1.1_
 <br><br>
 ## Example Usage
 See the [Getting Started page](https://github.com/m8r0wn/nullinux/wiki/Getting-Started)<br><br>
