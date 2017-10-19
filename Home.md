@@ -6,8 +6,7 @@
 
 1. **Enumerating multiple hosts at once**<br>
 Although a simple command line loop can be created, nullinux simplifies enumerating multiple hosts at once.<br><br>
-
-     Bash: _x=0;until [ $x -eq “3” ]; do enum4linux 192.168.1.$x; ((x++)); done_<br>
+     Bash: x=0;until [ $x -eq “3” ]; do enum4linux 192.168.1.$x; ((x++)); done
      OR nullinux: _python nullinux.py 192.168.1.1-3_
 
 2. **Creates a user.txt file** <br>
