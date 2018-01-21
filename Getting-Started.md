@@ -8,5 +8,4 @@ In the Linux terminal run:
 2. sudo chmod +x nullinux/setup.sh
 3. sudo ./nullinux/setup.sh
 
-OR download the .zip file HERE and run the setup script
 
