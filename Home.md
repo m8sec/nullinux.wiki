@@ -1,5 +1,3 @@
-## nullinux
-
 **nullinux** - is an internal penetration testing tool for Linux to identify and enumerate users, shares, operating system, and domain information via SMB. If no username and password are provided, nullinux will attempt to connect to the target using an SMB null session. nullinux acts as a wrapper around the Samba tools providing formatted output that can be directly implemented in further exploitation of the network. Some key benefits are:
 
 1. **Enumerate Multiple Hosts at Once**<br>
