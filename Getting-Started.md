@@ -1,5 +1,5 @@
 ## Dependencies
-nullinux has been developed and tested on the Kali Linux operating system. However, any Linux distribution with Python 2.7 and the Samba client package is capable of running nullinux. Download and run the setup.sh script to verify all required packages are installed. 
+nullinux has been developed and tested on the Kali Linux operating system. However, any Linux distribution with Python 2.7 and the smbclient package is capable of running nullinux. Download and run the setup.sh script to verify all required packages are installed. 
 
 ## Download & Install
 In the Linux terminal run:
