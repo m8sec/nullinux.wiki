@@ -1,4 +1,4 @@
-## nullinux v4.2 (Coming Soon)
+## nullinux v5.0 (Coming Soon)
 * Convert code to Python3.
 * Only show shares successfully enumerated, unless the -v (verbose) option is used.
 * Improve parsing command line arguments with argparse.
