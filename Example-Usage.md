@@ -2,7 +2,7 @@
 
     ~/nullinux# python nullinux.py 192.168.2.30-33
 
-           Starting nullinux v4.0 | 10-19-2017 08:20
+        Starting nullinux 5.1 | 05-27-2018 20:59
 
     [*] Targets Acquired, Starting Enumeration...
 
@@ -17,7 +17,7 @@
 ## Enumerating Directories from a server
     ~/nullinux# python nullinux.py -U Admin -P Password123 -shares 192.168.1.9
     
-    Starting nullinux v4.0 | 07-12-2017 08:01
+        Starting nullinux 5.1 | 05-27-2018 21:05
 
     [+] 192.168.1.9: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
         [*] Enumerating shares for 192.168.1.9
@@ -60,6 +60,8 @@
 
 ## Enumerating User Accounts
     ~/nullinux# ./nullinux.py -users 10.0.0.5
+
+        Starting nullinux 5.1 | 05-27-2018 21:10
     
     [*] Gathering Domain information
         +Domain Name: WORKGROUP
