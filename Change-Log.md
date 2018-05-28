@@ -1,9 +1,12 @@
+## nullinux v5.1
+* Made code Python 2/3 compatible to delete second branch.
+* Minor fixes to code formatting and command line args.
+
 ## nullinux v5.0
 * Convert code to Python3 (Released as new branch).
 * Only show shares successfully enumerated, unless the -v (verbose) option is used.
 * Improve parsing command line arguments with argparse.
 * Changes to help menu associate with argparse.
-
 
 ## nullinux v4.0
 * The original python code was revised to be more efficient and changed the way output from the Samba commands are parsed.
