@@ -1,4 +1,4 @@
-## nullinux v5.1
+## nullinux v5.2
 * Added the ability to set custom RID cycling ranges
 
 ## nullinux v5.1
