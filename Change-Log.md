@@ -1,4 +1,7 @@
 ## nullinux v5.1
+* Added the ability to set custom RID cycling ranges
+
+## nullinux v5.1
 * Made code Python 2/3 compatible to delete second branch.
 * Minor fixes to code formatting and command line args.
 
