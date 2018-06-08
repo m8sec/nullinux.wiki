@@ -33,3 +33,4 @@ See the [Example Usage](https://github.com/m8r0wn/nullinux/wiki/Example-Usage) p
       -users                      Enumerate users
       -a, -all                    Enumerate shares & users
       -q, -quick                  Fast user enumeration (use with -users or -all)
+      -r RID_RANGE                Set Custom RID cycling range
