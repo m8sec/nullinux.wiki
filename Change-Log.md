@@ -1,3 +1,6 @@
+## nullinux v5.3.0
+* Added threading to RID cycling
+
 ## nullinux v5.2
 * Added the ability to set custom RID cycling ranges
 
