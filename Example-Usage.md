@@ -4,8 +4,6 @@
 
         Starting nullinux v.5.1 | 05-27-2018 20:59
 
-    [*] Targets Acquired, Starting Enumeration...
-
     [+] 192.168.2.30: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
     [+] 192.168.2.31: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
     [+] 192.168.2.32: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
