@@ -1,3 +1,7 @@
+## nullinux v5.3.2
+* Utilize ipparser module for extracting target addresses at the command line
+* Update setup.sh file
+
 ## nullinux v5.3.0
 * Added threading to RID cycling
 
