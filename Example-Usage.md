@@ -9,8 +9,6 @@
     [+] 192.168.2.32: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
     [+] 192.168.2.33: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
 
-    [*] Scan Complete
-
 
 ## Enumerating Directories from a server
     ~/nullinux# python nullinux.py -U Admin -P Password123 -shares 192.168.1.9
@@ -52,7 +50,6 @@
             +   Program Files (x86)                DR
             +   ProgramData                        DH
             +   Python27                            D
-            +   SysQL                               D
             +   System Volume Information         DHS
 
 
@@ -103,8 +100,6 @@
                 + localadmin
                 - COMPUTERNAME\guest-disabled
     
-    [*] Found 10 USER(S) and 1 GROUP(S) for 10.0.0.5
-    [*] Generating user list nullinux_users.txt
-    [+] File complete
-    [*] Closing
+    [*] 10 USER(S) unique user(s) identified
+    [+] Writing users list nullinux_users.txt
 
