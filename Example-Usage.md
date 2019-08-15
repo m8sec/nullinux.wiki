@@ -1,14 +1,5 @@
-## Enumerating OS Information
-
-    ~/nullinux# python nullinux.py 192.168.2.30-33
-
-        Starting nullinux v.5.1 | 05-27-2018 20:59
-
-    [+] 192.168.2.30: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
-    [+] 192.168.2.31: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
-    [+] 192.168.2.32: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
-    [+] 192.168.2.33: Domain=[WORKGROUP] OS=[Windows 7 Enterprise 7601 Service Pack 1] Server=[Windows 7 Enterprise 6.1]
-
+## Overview
+By default, nullinux will enumerate the users and shares for all hosts provided. However, using the CMD arguments, users can customize the enumeration process.
 
 ## Enumerating Directories from a server
     ~/nullinux# python nullinux.py -U Admin -P Password123 -shares 192.168.1.9
