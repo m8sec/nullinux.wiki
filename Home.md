@@ -8,12 +8,12 @@
     nullinux 192.168.1.1,192.168.1.7
     ```
 
-2. **Creates a user.txt file** <br>
+2. **Creates a nullinux_users.txt File** <br>
 By using the command line argument “-users”, nullinux will attempt to enumerate users through all available options and display the results on screen. nullinux will compile all users collected during enumeration into a single .txt file, free of duplicates. This nullinux_users.txt file can then be used for password spraying or other internal attacks.<br><br>
 *Nullinux can also be set to use non-invasive or lengthy techniques to enumerate users through the "-quick" option. This will perform a quick enumeration of users leaving out brute force options such as known usernames, rid cycling, and enumerating the LSA.*
 
 
-3. **Dynamically enumerates shares**<br>
+3. **Dynamically Enumerates Shares & Root Directory**<br>
 The command line argument “-shares” will attempt to enumerate all available shares on the host and automatically attempt to enumerate the directory of each share found. Simplifying what used to be a very manual process. Both “-shares” and “-users” can be implemented together using the “-all” command line argument.
     ```bash
     nullinux -shares 192.168.1.1
