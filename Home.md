@@ -7,7 +7,6 @@
     ```
     or
     ```bash
-    python3 nullinux.py -all 192.168.1.1-5
     python3 nullinux.py 192.168.1.1,192.168.1.7
     ```
 
@@ -21,7 +20,7 @@ Nullinux can also be set to use non-invasive or lengthy techniques to enumerate 
 The command line argument “-shares” will attempt to enumerate all available shares on the host and automatically attempt to enumerate the directory of each share found. Simplifying what used to be a very manual process. Both “-shares” and “-users” can be implemented together using the “-all” command line argument.
     ```bash
     python3 nullinux.py -shares 192.168.1.1
-    python3 nullinux.py -all 10.0.0.1
+    python3 nullinux.py 10.0.0.1
     ```
 <br>
 
